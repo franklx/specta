@@ -63,8 +63,6 @@ bson = ["dep:bson"]
 uhlc = ["dep:uhlc"]
 ## [bytesize](https://docs.rs/bytesize) crate
 bytesize = ["dep:bytesize"]
-## [glam](https://docs.rs/glam) crate
-glam = ["dep:glam"]
 ## [tokio](https://docs.rs/tokio) crate
 tokio = ["dep:tokio"]
 ## [url](https://docs.rs/url) crate
@@ -83,10 +81,9 @@ indexmap = { version = "2", optional = true, default-features = false, features 
 ipnetwork = { version = "0.21", optional = true, default-features = false, features = [] }
 mac_address = { version = "1", optional = true, default-features = false, features = [] }
 bit-vec = { version = "0.10", optional = true, default-features = false, features = [] }
-bson = { version = "2", optional = true, default-features = false, features = [] }
+bson = { version = "3", optional = true }
 uhlc = { version = "0.9", optional = true, default-features = false, features = [] }
 bytesize = { version = "2", optional = true, default-features = false, features = [] }
-glam = { version = "0.22", optional = true, default-features = false, features = ["std"] }
 tokio = { version = "1", optional = true, default-features = false, features = ["sync"] }
 url = { version = "2", optional = true, default-features = false }
 paste = "1"

@@ -319,43 +319,6 @@ const _: () = {
     }
 };
 
-#[cfg(feature = "glam")]
-const _: () = {
-    use glam::*;
-
-    #[derive(Type)]
-    #[specta(remote = "DVec2", crate = "crate", export = false)]
-    #[allow(dead_code)]
-    struct DVec2Def {
-        x: f64,
-        y: f64,
-    }
-
-    #[derive(Type)]
-    #[specta(remote = "IVec2", crate = "crate", export = false)]
-    #[allow(dead_code)]
-    struct IVec2Def {
-        x: i32,
-        y: i32,
-    }
-
-    #[derive(Type)]
-    #[specta(remote = "DMat2", crate = "crate", export = false)]
-    #[allow(dead_code)]
-    struct DMat2Def {
-        pub x_axis: DVec2,
-        pub y_axis: DVec2,
-    }
-
-    #[derive(Type)]
-    #[specta(remote = "DAffine2", crate = "crate", export = false)]
-    #[allow(dead_code)]
-    struct DAffine2Def {
-        matrix2: DMat2,
-        translation: DVec2,
-    }
-};
-
 #[cfg(feature = "url")]
 impl_as!(
     url::Url as String
