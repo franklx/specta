@@ -1,7 +1,7 @@
 [package]
 name = "specta"
 description = "Easily export your Rust types to other languages"
-version = "1.1.1+frk.1"
+version = "1.1.1+frk.2"
 authors = ["Oscar Beaumont <oscar@otbeaumont.me>"]
 edition = "2021"
 license = "MIT"
@@ -70,7 +70,6 @@ url = ["dep:url"]
 
 [dependencies]
 specta-macros = { registry = "elleci", version = "1", path = "./macros" }
-serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", optional = true, default-features = false, features = ["std"] }
 uuid = { version = "1.2", optional = true, default-features = false, features = [] }
 chrono = { version = "0.4", optional = true, default-features = false, features = ["clock"] }
@@ -86,11 +85,9 @@ uhlc = { version = "0.9", optional = true, default-features = false, features = 
 bytesize = { version = "2", optional = true, default-features = false, features = [] }
 tokio = { version = "1", optional = true, default-features = false, features = ["sync"] }
 url = { version = "2", optional = true, default-features = false }
-paste = "1"
 document-features = "0.2"
 ctor = { version = "1", optional = true, default-features = false, features = ["std"] }
-once_cell = "1.16"
-indoc = "2"
+once_cell = "1"
 thiserror = "2"
 
 [dev-dependencies]
